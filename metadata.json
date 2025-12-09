@@ -1,0 +1,7 @@
+{
+  "name": "المخزون الذكي - Smart Inventory",
+  "description": "نظام شامل لجرد وتتبع الأصول باللغة العربية، يدعم QR Code، التقارير، والعمل دون اتصال.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
